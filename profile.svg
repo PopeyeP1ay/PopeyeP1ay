@@ -1,5 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 208" width="960" height="208" role="img" aria-labelledby="title">
   <title id="title">PopeyeP1ay — Independent developer for Windows and Android</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #float { animation: hover 5s ease-in-out infinite }
+      #buttons circle { animation: press 4s ease-in-out infinite }
+      #buttons circle:nth-child(2) { animation-delay: .56s }
+      #buttons circle:nth-child(3) { animation-delay: .84s }
+      #buttons circle:nth-child(4) { animation-delay: .28s }
+      .pulse { animation: flow 7s linear infinite }
+      .reverse { animation-direction: reverse; animation-duration: 9s }
+      @keyframes hover { 0%,100% {transform:translateY(3px)} 50% {transform:translateY(-5px)} }
+      @keyframes press { 0%,18%,100% {fill:#ffbb73} 9% {fill:white} }
+      @keyframes flow { to { stroke-dashoffset:-480 } }
+    }
+  </style>
   <defs>
     <linearGradient id="night" x2="1" y2=".3"><stop stop-color="#101723"/><stop offset="1" stop-color="#102f39"/></linearGradient>
     <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#5ce6cf" opacity=".28"/></pattern>
@@ -11,9 +25,16 @@
     <text x="40" y="124" fill="#f3f8ff" font-size="68" font-weight="bold" letter-spacing="-2">Popeye<tspan fill="#64e8cc">P1ay</tspan></text>
     <text x="44" y="166" fill="#ccdae9" font-size="22">Windows  /  Android  /  3D tools</text>
   </g>
+  <g fill="none" stroke-width="2" stroke-linecap="round">
+    <path stroke="#25545e" d="M498 86h72l28 28h100M548 152h56l22-22h66M812 84h56l24-24h44M810 114h62l22 22h36"/>
+    <path class="pulse" stroke="#64e8cc" stroke-dasharray="15 145" d="M498 86h72l28 28h100M812 84h56l24-24h44"/>
+    <path class="pulse reverse" stroke="#ffbb73" stroke-dasharray="8 152" d="M548 152h56l22-22h66M810 114h62l22 22h36"/>
+  </g>
+  <g id="float">
   <g transform="translate(746 104) rotate(-9)" stroke="#64e8cc" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
     <path d="M-54-48H54Q85-48 93-12L105 42Q108 74 81 68L44 34H-44L-81 68Q-108 74-105 42L-93-12Q-85-48-54-48Z" fill="#142733"/>
     <path d="M-70-5H-34M-52-23V13M-9 16H9"/>
-    <g fill="#ffbb73" stroke="none"><circle cx="56" cy="-21" r="6"/><circle cx="56" cy="11" r="6"/><circle cx="40" cy="-5" r="6"/><circle cx="72" cy="-5" r="6"/></g>
+    <g id="buttons" fill="#ffbb73" stroke="none"><circle cx="56" cy="-21" r="6"/><circle cx="56" cy="11" r="6"/><circle cx="40" cy="-5" r="6"/><circle cx="72" cy="-5" r="6"/></g>
+  </g>
   </g>
 </svg>
