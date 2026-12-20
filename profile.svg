@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 208" width="960" height="208" role="img" aria-labelledby="title">
+  <title id="title">PopeyeP1ay — Independent developer for Windows and Android</title>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".3"><stop stop-color="#101723"/><stop offset="1" stop-color="#102f39"/></linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#5ce6cf" opacity=".28"/></pattern>
+  </defs>
+  <rect width="960" height="208" rx="18" fill="url(#night)"/>
+  <path d="M590 0H945Q960 0 960 16V192Q960 208 945 208H520Z" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="44" y="54" fill="#64e8cc" font-size="15" font-weight="bold" letter-spacing="3">INDEPENDENT DEVELOPER</text>
+    <text x="40" y="124" fill="#f3f8ff" font-size="68" font-weight="bold" letter-spacing="-2">Popeye<tspan fill="#64e8cc">P1ay</tspan></text>
+    <text x="44" y="166" fill="#ccdae9" font-size="22">Windows  /  Android  /  3D tools</text>
+  </g>
+  <g transform="translate(746 104) rotate(-9)" stroke="#64e8cc" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-54-48H54Q85-48 93-12L105 42Q108 74 81 68L44 34H-44L-81 68Q-108 74-105 42L-93-12Q-85-48-54-48Z" fill="#142733"/>
+    <path d="M-70-5H-34M-52-23V13M-9 16H9"/>
+    <g fill="#ffbb73" stroke="none"><circle cx="56" cy="-21" r="6"/><circle cx="56" cy="11" r="6"/><circle cx="40" cy="-5" r="6"/><circle cx="72" cy="-5" r="6"/></g>
+  </g>
+</svg>
