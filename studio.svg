@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="136" viewBox="0 0 960 136" role="img">
+<title>HUMANOIT Character Studio</title>
+<defs>
+<linearGradient id="ink" x2="1" y2=".45"><stop stop-color="#52ffe2"/><stop offset=".52" stop-color="#65cbff"/><stop offset="1" stop-color="#248cfa"/></linearGradient>
+<radialGradient id="gas"><stop stop-color="#52ffe2" stop-opacity=".48"/><stop offset=".5" stop-color="#248cfa" stop-opacity=".21"/><stop offset="1" stop-color="#248cfa" stop-opacity="0"/></radialGradient>
+<radialGradient id="core" cx=".35" cy=".25" r=".78"><stop stop-color="#21376b"/><stop offset=".8" stop-color="#05081b"/><stop offset="1" stop-color="#443793"/></radialGradient>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter>
+<clipPath id="clip"><rect width="960" height="136" rx="20"/></clipPath>
+</defs>
+<style>
+@media (prefers-reduced-motion:no-preference){
+.orbit{animation:orbit 24s linear infinite}.rev{animation:orbit 36s linear infinite reverse}
+.pulse{animation:pulse 4s ease-in-out infinite alternate}.run{animation:run 8s linear infinite}
+.lift{animation:lift 6s ease-in-out infinite alternate}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes run{to{stroke-dashoffset:-600}}
+@keyframes pulse{from{opacity:.38}to{opacity:1}}
+@keyframes lift{to{transform:translateY(-9px)}}
+}
+</style>
+<g clip-path="url(#clip)"><rect width="960" height="136" fill="#080e20"/>
+<ellipse cx="748" cy="68" rx="335" ry="115.6" fill="url(#gas)" class="pulse"/>
+<text x="36" y="47" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="15" letter-spacing="2" fill="#52ffe2">01    3D TOOLS   /   LIVE MOTION</text><text x="34" y="96" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="32" letter-spacing="-0.7" fill="white">HUMANOIT Character Studio</text><g transform="translate(775 68)"><path d="M-167 0 C-85 0 -86 -140 0 0 S96 0 168 0" stroke="url(#ink)" stroke-width="1.2" fill="none" opacity=".8"/><path d="M-167 0 C-85 0 -86 -140 0 0 S96 0 168 0" stroke="white" stroke-width="1.8" fill="none" class="run" stroke-dasharray="18 282" style="animation-delay:-0.0s"/><path d="M-167 0 C-85 0 -86 -123 0 0 S96 0 168 0" stroke="url(#ink)" stroke-width="1.2" fill="none" opacity=".8"/><path d="M-167 0 C-85 0 -86 -106 0 0 S96 0 168 0" stroke="url(#ink)" stroke-width="1.2" fill="none" opacity=".8"/><path d="M-167 0 C-85 0 -86 -89 0 0 S96 0 168 0" stroke="url(#ink)" stroke-width="1.2" fill="none" opacity=".8"/><path d="M-167 0 C-85 0 -86 -72 0 0 S96 0 168 0" stroke="url(#ink)" stroke-width="1.2" fill="none" opacity=".8"/><path d="M-167 0 C-85 0 -86 -72 0 0 S96 0 168 0" stroke="white" stroke-width="1.8" fill="none" class="run" stroke-dasharray="18 282" style="animation-delay:-2.0s"/><path d="M-167 0 C-85 0 -86 -55 0 0 S96 0 168 0" stroke="url(#ink)" stroke-width="1.2" fill="none" opacity=".8"/><path d="M-167 0 C-85 0 -86 -38 0 0 S96 0 168 0" stroke="url(#ink)" stroke-width="1.2" fill="none" opacity=".8"/><path d="M-167 0 C-85 0 -86 -21 0 0 S96 0 168 0" stroke="url(#ink)" stroke-width="1.2" fill="none" opacity=".8"/><path d="M-167 0 C-85 0 -86 -4 0 0 S96 0 168 0" stroke="url(#ink)" stroke-width="1.2" fill="none" opacity=".8"/><path d="M-167 0 C-85 0 -86 -4 0 0 S96 0 168 0" stroke="white" stroke-width="1.8" fill="none" class="run" stroke-dasharray="18 282" style="animation-delay:-4.0s"/><path d="M-167 0 C-85 0 -86 13 0 0 S96 0 168 0" stroke="url(#ink)" stroke-width="1.2" fill="none" opacity=".8"/><path d="M-167 0 C-85 0 -86 30 0 0 S96 0 168 0" stroke="url(#ink)" stroke-width="1.2" fill="none" opacity=".8"/><path d="M-167 0 C-85 0 -86 47 0 0 S96 0 168 0" stroke="url(#ink)" stroke-width="1.2" fill="none" opacity=".8"/><path d="M-167 0 C-85 0 -86 64 0 0 S96 0 168 0" stroke="url(#ink)" stroke-width="1.2" fill="none" opacity=".8"/><path d="M-167 0 C-85 0 -86 64 0 0 S96 0 168 0" stroke="white" stroke-width="1.8" fill="none" class="run" stroke-dasharray="18 282" style="animation-delay:-6.0s"/><path d="M-167 0 C-85 0 -86 81 0 0 S96 0 168 0" stroke="url(#ink)" stroke-width="1.2" fill="none" opacity=".8"/><path d="M-167 0 C-85 0 -86 98 0 0 S96 0 168 0" stroke="url(#ink)" stroke-width="1.2" fill="none" opacity=".8"/><g class="orbit"><path d="M0 -43L37 -21V21L0 43L-37 21V-21Z M0 43V0L37 -21M0 0L-37 -21" stroke="#52ffe2" stroke-width="2" fill="none" /></g></g></g><rect x=".5" y=".5" width="959" height="135" rx="20" stroke="#859dc8" stroke-opacity=".25" fill="none"/></svg>

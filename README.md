@@ -1,14 +1,22 @@
-![PopeyeP1ay — Independent developer for Windows and Android](./profile.svg)
+![PopeyeP1ay · Independent developer · Software engineering, graphics and 3D](./profile.svg)
 
-I work on game ports for Windows and Android. I’m especially interested in how older games render on modern hardware and how to make their controls feel natural on a touchscreen. I also build tools for testing 3D characters in motion.
+I build software for **Windows and Android**. My work ranges from real-time character animation to getting older game engines running on new hardware. I’m especially interested in what happens between an input and the frame you see on screen.
 
-## Featured work
+[Browse all six projects without animation](./PROJECTS.md)
 
-| Project | What I’m working on |
-| :--- | :--- |
-| [**Dead Island Riptide Recompiled**](https://github.com/PopeyeP1ay/Dead-Island-Riptide-Recompiled) | Xbox 360 static recompilation with ReXGlue, Vulkan rendering and keyboard and mouse controls on Windows. Android ARM64 support is in development. |
-| [**Fallout New Vegas for Android**](https://github.com/PopeyeP1ay/Fallout-New-Vegas-Android) | An Android ARM64 development preview with a custom touch interface, controller support and an experimental renderer. |
-| [**HUMANOIT Character Studio**](https://github.com/PopeyeP1ay/Humanoit-Character-Studio) | An independent fork of Humanoit with webcam tracking, a playable sandbox and camera controls. [See Live Motion in action →](https://github.com/PopeyeP1ay/Humanoit-Character-Studio#live-motion-demo) |
+## Selected projects
+
+[![HUMANOIT Character Studio · 3D tools and live motion](./studio.svg)](https://github.com/PopeyeP1ay/Humanoit-Character-Studio)
+
+I’m developing an independent [fork of Humanoit](https://github.com/PopeyeP1ay/Humanoit-Character-Studio) for trying out expressions, camera angles and movement on a 3D character. [Watch the 19-second Live Motion demo →](https://github.com/PopeyeP1ay/Humanoit-Character-Studio#live-motion-demo)
+
+[![Dead Island Riptide Recompiled · Systems and static recompilation](./systems.svg)](https://github.com/PopeyeP1ay/Dead-Island-Riptide-Recompiled)
+
+[Dead Island Riptide Recompiled](https://github.com/PopeyeP1ay/Dead-Island-Riptide-Recompiled) uses ReXGlue to recompile Xbox 360 code for Windows. It pairs Vulkan rendering with keyboard and mouse controls. Android ARM64 support is in development.
+
+[![Fallout New Vegas for Android · Touch interfaces](./android.svg)](https://github.com/PopeyeP1ay/Fallout-New-Vegas-Android)
+
+For [Fallout New Vegas on Android](https://github.com/PopeyeP1ay/Fallout-New-Vegas-Android), I’m adapting the interface to touchscreens and testing controller input alongside an experimental renderer.
 
 ## More Android projects
 
